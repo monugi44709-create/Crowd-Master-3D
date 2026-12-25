@@ -1,0 +1,6 @@
+{
+  "name": "भीड़ युद्ध 3D (Crowd Rush 3D)",
+  "description": "एक शानदार 3D क्राउड रनर गेम — नीली भीड़ को ×2, ×3, ×5 गेट से बढ़ाकर लाल दुश्मनों और उनके बेस को हराएँ, कॉइन्स कमाएँ, स्किन्स और अपग्रेड अनलॉक करें।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
