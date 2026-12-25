@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0b192c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d6ef5"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- Inner glowing gate arch -->
+  <path d="M96 404V184C96 144 128 112 168 112H344C384 112 416 144 416 184V404" fill="none" stroke="url(#gold)" stroke-width="28" stroke-linecap="round"/>
+  <rect x="116" y="132" width="280" height="252" rx="28" fill="url(#sky)" fill-opacity="0.92"/>
+  <!-- Top crown jewel -->
+  <polygon points="256,42 302,102 210,102" fill="url(#gold)" stroke="#92400e" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Crowd warriors inside the gate -->
+  <!-- Left warrior -->
+  <circle cx="176" cy="264" r="28" fill="#dbeafe"/>
+  <path d="M132 368C132 332 152 304 176 304C198 304 216 322 220 344" fill="#93c5fd"/>
+  <!-- Right warrior -->
+  <circle cx="336" cy="264" r="28" fill="#dbeafe"/>
+  <path d="M380 368C380 332 360 304 336 304C314 304 296 322 292 344" fill="#93c5fd"/>
+  <!-- Center hero warrior -->
+  <circle cx="256" cy="236" r="40" fill="#ffffff"/>
+  <rect x="228" y="224" width="56" height="16" rx="8" fill="#0f2d5c"/>
+  <path d="M188 372C188 320 218 286 256 286C294 286 324 320 324 372Z" fill="#ffffff"/>
+  <!-- Bold x5 emblem bar at bottom -->
+  <rect x="156" y="378" width="200" height="58" rx="18" fill="#f59e0b" stroke="#fef08a" stroke-width="6"/>
+  <text x="256" y="421" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="40" fill="#0f172a">×5</text>
+</svg>

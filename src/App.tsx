@@ -5,6 +5,7 @@ import { createDefaultSave } from './game/storage';
 import { HudSnapshot, SaveData, SkinId, UpgradeKey } from './game/types';
 import { CastleIcon, CoinIcon, CrowdIcon, TitleLockupSvg } from './components/GameIcons';
 import { ShopModal } from './components/ShopModal';
+import { PWAInstallButton } from './components/PWAInstallButton';
 
 const INITIAL_HUD: HudSnapshot = {
   phase: 'title',
@@ -239,13 +240,16 @@ export default function App() {
               <span>खेल शुरू करें</span>
             </button>
 
-            <button
-              onClick={() => setShopOpen(true)}
-              className="btn-tactile px-5 py-2.5 rounded-xl bg-[#0b192c]/90 hover:bg-[#152d4d] border border-white/25 text-white text-sm font-bold flex items-center gap-2 shadow-lg cursor-pointer whitespace-nowrap"
-            >
-              <Store className="w-4 h-4 text-amber-300" />
-              <span>स्किन और अपग्रेड</span>
-            </button>
+            <div className="flex items-center justify-center gap-2.5 flex-wrap">
+              <button
+                onClick={() => setShopOpen(true)}
+                className="btn-tactile px-5 py-2.5 rounded-xl bg-[#0b192c]/90 hover:bg-[#152d4d] border border-white/25 text-white text-sm font-bold flex items-center gap-2 shadow-lg cursor-pointer whitespace-nowrap"
+              >
+                <Store className="w-4 h-4 text-amber-300" />
+                <span>स्किन और अपग्रेड</span>
+              </button>
+              <PWAInstallButton />
+            </div>
 
             <p
               className="text-xs font-semibold text-white/90 text-center"
@@ -280,6 +284,7 @@ export default function App() {
             >
               <Store className="w-4 h-4 text-amber-300" /> स्किन और अपग्रेड
             </button>
+            <PWAInstallButton compact />
             <button
               onClick={handleHome}
               className="btn-tactile w-full py-2.5 rounded-xl bg-transparent hover:bg-white/10 text-slate-300 font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
